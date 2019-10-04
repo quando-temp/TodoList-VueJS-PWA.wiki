@@ -1,0 +1,3 @@
+- Signin Pages: `/auth/login`
+- Signup Pages: `/auth/signup`
+- homepage (List of task): `/home`
